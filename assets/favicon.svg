@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#5B189A"/>
+  <text x="32" y="44" text-anchor="middle"
+        font-family="Poppins, Arial, sans-serif"
+        font-size="40" font-weight="900" font-style="italic"
+        fill="#FFC72C">A<tspan font-size="22" dy="-8">+</tspan></text>
+</svg>

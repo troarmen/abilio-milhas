@@ -1,0 +1,18 @@
+{
+  "name": "A+ Milhas",
+  "short_name": "A+ Milhas",
+  "description": "Curso A+ Milhas — Aumente suas milhas e alcance seus sonhos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2D0A5C",
+  "theme_color": "#5B189A",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
